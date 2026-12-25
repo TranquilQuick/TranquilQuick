@@ -9,6 +9,11 @@
 ⬜⬜️⬜️⬜️⬜️⬜️⬜️⬜
 ⬜⬜️⬜️⬜️⬜️⬜️⬜️⬜
 ⬜⬜⬜⬜⬜⬜
+
+You have no choice but to decline any invitation to join; even if they tell you it’s "just for the sake of having your name on the list," it’s almost certainly a trap.
+Once you’ve turned them down or withdrawn, never look back just keep moving forward, staying true to who you are.
+Don’t get caught up in thoughts about "faith" or anything of that sort; life is dull if you aren’t living as your authentic self.
+It’s your own life, after all it’s not about what others think or say. What matters most is that you find your own strength and well-being.
 -->
 ---
 ```py
